@@ -2,7 +2,7 @@ build:
   version: "1.0"
 
 accounts:
-  message: "Hey, welcome to EazyBank accounts related Producation webhook APIs"
+  message: "Hey, welcome to EazyBank accounts related Producation Webhook APIs"
   contactDetails:
     name: "Reine gaurav - Product Owner"
     email: "{cipher}76152ad7b54bc3dd6e2413937731086cc0765f7a997d82ad7854a19cf5ed9d2774d99a3a7847bcc42dfd36608a8cea28"
