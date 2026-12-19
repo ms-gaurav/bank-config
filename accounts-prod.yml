@@ -4,7 +4,7 @@ build:
 accounts:
   message: "Hey, welcome to EazyBank accounts related Producation Webhook APIs"
   contactDetails:
-    name: "gaurav patil - Product Owner"
+    name: "gaurav patil -SME"
     email: "{cipher}76152ad7b54bc3dd6e2413937731086cc0765f7a997d82ad7854a19cf5ed9d2774d99a3a7847bcc42dfd36608a8cea28"
   onCallSupport:
     - (453) 392-4829
